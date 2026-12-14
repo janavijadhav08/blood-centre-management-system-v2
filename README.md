@@ -161,7 +161,7 @@ Username :Admin or admin
 Password:Test@123
 
 * Kajal Tiwari
-* Janvi Jadhav
+* Janavi Jadhav
 * Gaytri Marke
 * Gauravi Naitam 
 
